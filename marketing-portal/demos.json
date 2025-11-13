@@ -1,0 +1,121 @@
+[
+  {
+    "id":"demo-obs-1",
+    "demoName":"Observability Cloud Technical Deep Dive",
+    "thumbnailURL":"../Assets/observability.png",
+    "area":"Observability",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/sgb0rrj"
+  },
+  {
+    "id":"demo-obs-2",
+    "demoName":"Cisco AI PODs + Splunk Observability",
+    "thumbnailURL":"../Assets/pods.png",
+    "area":"Observability",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/2sk0bvw"
+  },
+  {
+    "id":"demo-obs-3",
+    "demoName":"O11y Cloud Overview",
+    "thumbnailURL":"../Assets/olly.png",
+    "area":"Observability",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/wrc0w3q"
+  },
+  {
+    "id":"demo-plat-1",
+    "demoName":"Ingest & Data Pipelines (Edge Processor)",
+    "thumbnailURL":"../Assets/Edge.png",
+    "area":"Platform",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/abi0zxk"
+  },
+  {
+    "id":"demo-plat-2",
+    "demoName":"Search, Indexing & Federated Access",
+    "thumbnailURL":"../Assets/federated.png",
+    "area":"Platform",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/FS-S3-Demo"
+  },
+  {
+    "id":"demo-plat-3",
+    "demoName":"Admin, Scale & Upgrade Readiness",
+    "thumbnailURL":"../Assets/compass.png",
+    "area":"Platform",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/l1b05i5"
+  },
+  {
+    "id":"demo-bi-1",
+    "demoName":"Business Intelligence (CompassCxC)",
+    "thumbnailURL":"../Assets/BIthumb2.png",
+    "area":"Business Intelligence",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/compassCxC"
+  },
+  {
+    "id":"demo-sec-1",
+    "demoName":"SOC of the Future",
+    "thumbnailURL":"../Assets/socfuture.png",
+    "area":"Security",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/socofthefuture"
+  },
+  {
+    "id":"demo-sec-2",
+    "demoName":"Supercharge Security Operations",
+    "thumbnailURL":"../Assets/supercharge.png",
+    "area":"Security",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/ai-assisted-playbook-editor"
+  },
+  {
+    "id":"demo-sec-3",
+    "demoName":"Unify TDIR with Agentic SOC Platform",
+    "thumbnailURL":"../Assets/TDIR.png",
+    "area":"Security",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/ES-Editions-8-2"
+  },
+  {
+    "id":"demo-ai-asst-1",
+    "demoName":"AI Assistant for SPL",
+    "thumbnailURL":"../Assets/ai1.png",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/saia"
+  },
+  {
+    "id":"demo-ai-asst-2",
+    "demoName":"AI Assistant in Observability Cloud",
+    "thumbnailURL":"../Assets/ai2.png",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/o11y-aia"
+  },
+  {
+    "id":"demo-ai-asst-3",
+    "demoName":"AI Assistant in Enterprise Security",
+    "thumbnailURL":"../Assets/ai3.png",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/splunk-es-ai"
+  },
+  {
+    "id":"demo-ai-ml",
+    "demoName":"Machine learning",
+    "thumbnailURL":"../Assets/icon_machine-learning_color-w.png",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/splunk-ai?g=cmed5q1ho000004jmepyw3so3&s=0"
+  },
+  {
+    "id":"demo-ai-dl",
+    "demoName":"Deep learning",
+    "thumbnailURL":"../Assets/icon_deep-learning_color-w.png",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/splunk-ai?g=cmek6v9th000004ld03ee3vdm&s=0"
+  },
+  {
+    "id":"demo-ai-genai",
+    "demoName":"Generative AI",
+    "thumbnailURL":"../Assets/icon_generative-ai_color-w.svg",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/llm-integrations-start?g=cmdnpdqlg000204l14vvs8x5d&s=0&utm_source=navattic"
+  },
+  {
+    "id":"demo-ai-agentic",
+    "demoName":"Agentic AI",
+    "thumbnailURL":"../Assets/icon_splunk-ai_color-w.png",
+    "area":"AI",
+    "embedURL":"https://cisco-full-stack-observability.navattic.com/splunk-ai?g=cmed6dekb000004ky0spihzf9&s=0"
+  }
+]

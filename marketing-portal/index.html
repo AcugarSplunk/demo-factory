@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marketing Demo Portal — Customizable</title>
+
+  <!-- Google Fonts (pre-defined options) -->
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+  <!-- Static Splunk logo for the portal header -->
+  <img id="logoPreview" alt="Splunk Logo" src="../Assets/Splunklogo.png" />
+      <div class="title-area">
+  <h1 id="siteTitle"><span class="grad">Demo</span> <span class="portal">Factory</span></h1>
+        <small id="siteSubtitle">Customize branding and choose demos</small>
+      </div>
+    </div>
+    <div class="actions">
+  <button id="saveBtn" class="file-btn btn">Save Configuration</button>
+  <button id="refreshBtn" class="file-btn btn">Refresh Demos</button>
+  <button id="resetBtn" class="file-btn btn">Reset to Default</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="controls">
+      <section class="control-block">
+        <h3>Branding</h3>
+        <div class="file-control">
+          <label class="file-btn btn" for="logoInput">Upload logo</label>
+          <input id="logoInput" type="file" accept="image/*">
+        </div>
+        <label>Primary color
+          <input id="primaryColor" type="color" value="#0b6efd">
+        </label>
+        <label>Secondary color
+          <input id="secondaryColor" type="color" value="#1e293b">
+        </label>
+      </section>
+
+      <section class="control-block">
+        <h3>Page Content</h3>
+        <label>Title
+          <input id="pageTitle" type="text" placeholder="Demo" value="Demo">
+        </label>
+        <label>Subtitle
+          <input id="pageSubtitle" type="text" placeholder="Explore our curated collection of demonstrations." value="Explore our curated collection of demonstrations.">
+        </label>
+      </section>
+
+      <section class="control-block">
+        <h3>Demo Selection</h3>
+        <label>Filter by area
+          <select id="areaFilter">
+            <option value="all">All</option>
+          </select>
+        </label>
+        <div id="availableDemos" class="available-list" aria-live="polite">
+          <!-- list of available demos with checkboxes populated dynamically -->
+        </div>
+      </section>
+
+      
+    </aside>
+
+    <section class="preview">
+      <!-- Uploaded logo preview (shows the image uploaded via Branding panel) -->
+      <div class="uploaded-logo-section">
+        <h2>Uploaded Logo</h2>
+        <div class="uploaded-logo-wrap">
+          <img id="uploadedLogoPreview" src="" alt="Uploaded logo preview" hidden />
+        </div>
+      </div>
+
+      <!-- Expanded instructions block placed under Uploaded Logo -->
+      <section class="instructions-expanded">
+        <h3>Instructions</h3>
+        <ol>
+          <li>Filter demos by area on the left and check demos to add them to your portal.</li>
+          <li>Drag selected demo cards to reorder the preview.</li>
+          <li>Click "Save Configuration" to persist your layout to localStorage.</li>
+        </ol>
+      </section>
+
+      <h2>Selected Demos</h2>
+      <div id="selectedDemos" class="cards-grid" aria-live="polite">
+        <!-- selected demo cards appear here; draggable -->
+      </div>
+    </section>
+  </main>
+
+  <template id="demoCardTemplate">
+    <article class="demo-card" draggable="true">
+      <div class="card-top">
+        <img class="thumb" src="" alt="thumbnail">
+        <div class="meta">
+          <h3 class="demo-name"></h3>
+          <p class="demo-area"></p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="removeBtn btn">Remove</button>
+      </div>
+      <div class="embed-wrap" hidden>
+        <iframe class="demo-iframe" src="" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </article>
+  </template>
+
+  <script src="scripts.js" type="module"></script>
+</body>
+</html>

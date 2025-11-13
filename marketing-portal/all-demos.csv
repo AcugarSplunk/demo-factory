@@ -1,0 +1,19 @@
+Area,DemoName,Thumbnail,DemoPage,EmbedURL
+Observability,Observability Cloud Technical Deep Dive,Assets/observability.png,observability1.html,https://cisco-full-stack-observability.navattic.com/sgb0rrj
+Observability,Cisco AI PODs + Splunk Observability,Assets/pods.png,observability2.html,https://cisco-full-stack-observability.navattic.com/2sk0bvw
+Observability,O11y Cloud Overview,Assets/olly.png,observability3.html,https://cisco-full-stack-observability.navattic.com/wrc0w3q
+Platform,Ingest & Data Pipelines (Edge Processor),Assets/Edge.png,platform1.html,https://cisco-full-stack-observability.navattic.com/abi0zxk
+Platform,"Search, Indexing & Federated Access",Assets/federated.png,platform2.html,https://cisco-full-stack-observability.navattic.com/FS-S3-Demo
+Platform,"Admin, Scale & Upgrade Readiness",Assets/compass.png,platform3.html,https://cisco-full-stack-observability.navattic.com/l1b05i5
+Business Intelligence,Business Intelligence (CompassCxC),Assets/BIthumb2.png,bi.html,https://cisco-full-stack-observability.navattic.com/compassCxC
+Security,SOC of the Future,Assets/socfuture.png,security1.html,https://cisco-full-stack-observability.navattic.com/socofthefuture
+Security,Supercharge Security Operations,Assets/supercharge.png,security2.html,https://cisco-full-stack-observability.navattic.com/ai-assisted-playbook-editor
+Security,Unify TDIR with Agentic SOC Platform,Assets/TDIR.png,security3.html,https://cisco-full-stack-observability.navattic.com/ES-Editions-8-2
+AI,AI Assistant for SPL,Assets/ai1.png,AIassistants1.html,https://cisco-full-stack-observability.navattic.com/saia
+AI,AI Assistant in Observability Cloud,Assets/ai2.png,AIassistants2.html,https://cisco-full-stack-observability.navattic.com/o11y-aia
+AI,AI Assistant in Enterprise Security,Assets/ai3.png,AIassistants3.html,https://cisco-full-stack-observability.navattic.com/splunk-es-ai
+AI,Machine learning,,ai1.html,https://cisco-full-stack-observability.navattic.com/splunk-ai?g=cmed5q1ho000004jmepyw3so3&s=0
+AI,Deep learning,,ai2.html,https://cisco-full-stack-observability.navattic.com/splunk-ai?g=cmek6v9th000004ld03ee3vdm&s=0
+AI,Generative AI,,ai3.html,https://cisco-full-stack-observability.navattic.com/llm-integrations-start?g=cmdnpdqlg000204l14vvs8x5d&s=0&utm_source=navattic
+AI,Agentic AI,,ai4.html,https://cisco-full-stack-observability.navattic.com/splunk-ai?g=cmed6dekb000004ky0spihzf9&s=0
+Observability,Log Observer Connect,,,https://cisco-full-stack-observability.navattic.com/loc
