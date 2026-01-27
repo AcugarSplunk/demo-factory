@@ -1,0 +1,252 @@
+/**
+ * Demo Factory Design System - Component Styles
+ * 
+ * Reusable component styles that follow the Demo Factory design language.
+ * These can be applied to any HTML elements in your portal.
+ * 
+ * Prerequisites:
+ * - Import design-tokens.css before this file
+ * 
+ * Usage:
+ * <link rel="stylesheet" href="path/to/design-tokens.css">
+ * <link rel="stylesheet" href="path/to/components.css">
+ */
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body.df-body {
+  min-height: 100vh;
+  font-family: var(--df-font-family);
+  font-size: var(--df-font-size-base);
+  color: var(--df-text-primary);
+  background: var(--df-gradient-bg) fixed no-repeat;
+  padding: var(--df-spacing-2xl) var(--df-spacing-xl);
+  text-align: center;
+}
+
+/* Typography Utilities */
+.df-gradient-text {
+  background: var(--df-gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.df-heading-xl {
+  font-size: var(--df-font-size-2xl);
+  font-weight: var(--df-font-weight-black);
+  letter-spacing: 0.35px;
+  line-height: var(--df-line-height-tight);
+  margin: 10px 0 45px;
+}
+
+.df-heading-lg {
+  font-size: var(--df-font-size-xl);
+  font-weight: var(--df-font-weight-black);
+  letter-spacing: 0.2px;
+  line-height: var(--df-line-height-normal);
+}
+
+.df-text-muted {
+  color: var(--df-text-muted);
+  opacity: 0.95;
+}
+
+/* Card Components */
+.df-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+  border-radius: var(--df-radius-lg);
+  border: 1px solid var(--df-border-color);
+  padding: var(--df-spacing-lg);
+  box-shadow: var(--df-shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--df-spacing-sm);
+}
+
+.df-card-simple {
+  background: var(--df-bg-card);
+  border-radius: var(--df-radius-lg);
+  border: 1px solid var(--df-border-color);
+  padding: var(--df-spacing-lg);
+  backdrop-filter: blur(6px);
+}
+
+/* Button Components */
+.df-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--df-spacing-sm);
+  padding: var(--df-spacing-sm) var(--df-spacing-md);
+  border-radius: var(--df-radius-md);
+  border: 0;
+  font-family: var(--df-font-family);
+  font-size: var(--df-font-size-md);
+  font-weight: var(--df-font-weight-bold);
+  cursor: pointer;
+  transition: all var(--df-transition-fast);
+}
+
+.df-btn-primary {
+  background: var(--df-gradient-primary);
+  color: var(--df-text-dark);
+}
+
+.df-btn-primary:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.df-btn-primary:disabled,
+.df-btn-primary[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
+}
+
+.df-btn-secondary {
+  background: transparent;
+  border: 1px solid var(--df-border-color-light);
+  color: var(--df-text-primary);
+}
+
+.df-btn-secondary:hover {
+  background: var(--df-bg-card-hover);
+}
+
+.df-btn-secondary:disabled,
+.df-btn-secondary[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Logo Display */
+.df-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--df-spacing-lg);
+  margin-bottom: var(--df-spacing-sm);
+}
+
+.df-logo {
+  height: 60px;
+  filter: drop-shadow(var(--df-shadow-sm));
+  object-fit: contain;
+}
+
+.df-logo-sm {
+  height: 50px;
+}
+
+.df-plus-icon {
+  font-size: 42px;
+  font-weight: var(--df-font-weight-black);
+  line-height: var(--df-line-height-tight);
+  opacity: 0.9;
+}
+
+/* Image Components */
+.df-thumbnail {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--df-radius-xl);
+  transition: transform var(--df-transition-normal), filter var(--df-transition-normal);
+}
+
+.df-thumbnail:hover {
+  transform: translateY(-2px);
+  filter: var(--df-shadow-glow);
+}
+
+.df-thumbnail-sm {
+  width: 120px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: var(--df-radius-sm);
+  border: 1px solid var(--df-border-color);
+}
+
+/* Layout Components */
+.df-container {
+  position: relative;
+  z-index: var(--df-z-base);
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.df-grid {
+  display: grid;
+  gap: var(--df-spacing-lg);
+}
+
+.df-grid-auto {
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+.df-flex {
+  display: flex;
+  gap: var(--df-spacing-lg);
+}
+
+.df-flex-center {
+  justify-content: center;
+  align-items: center;
+}
+
+.df-flex-between {
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Accessibility */
+.df-btn:focus-visible,
+.df-thumbnail:focus-visible {
+  outline: 2px solid var(--df-text-primary);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .df-grid {
+    gap: var(--df-spacing-xl);
+  }
+}
+
+@media (max-width: 720px) {
+  body.df-body {
+    padding: var(--df-spacing-xl);
+  }
+  
+  .df-logos {
+    gap: var(--df-spacing-md);
+  }
+  
+  .df-logo {
+    height: 48px;
+  }
+  
+  .df-logo-sm {
+    height: 40px;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .df-thumbnail,
+  .df-btn {
+    transition: none;
+  }
+}

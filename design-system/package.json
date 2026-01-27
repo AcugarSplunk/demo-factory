@@ -1,0 +1,29 @@
+{
+  "name": "@demo-factory/design-system",
+  "version": "1.0.0",
+  "description": "Reusable design system for Demo Factory portals",
+  "main": "demo-factory.css",
+  "private": true,
+  "files": [
+    "design-tokens.css",
+    "components.css",
+    "demo-factory.css",
+    "README.md",
+    "QUICKSTART.md"
+  ],
+  "keywords": [
+    "design-system",
+    "css",
+    "demo-factory",
+    "cisco",
+    "splunk",
+    "ui-components"
+  ],
+  "author": "Demo Factory",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AcugarSplunk/demo-factory.git",
+    "directory": "design-system"
+  }
+}
