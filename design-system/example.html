@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Factory Design System - Example</title>
+  
+  <!-- Import Demo Factory Design System (all-in-one) -->
+  <link rel="stylesheet" href="demo-factory.css">
+  
+  <!-- OR use separate files for more control:
+  <link rel="stylesheet" href="design-tokens.css">
+  <link rel="stylesheet" href="components.css">
+  -->
+</head>
+<body class="df-body">
+  <div class="df-container">
+    
+    <!-- Logo Section -->
+    <div class="df-logos">
+      <img class="df-logo" src="../Assets/Cisco logo blue.png" alt="Cisco">
+      <span class="df-plus-icon">+</span>
+      <img class="df-logo df-logo-sm" src="../Assets/Splunklogo.png" alt="Splunk">
+    </div>
+    
+    <!-- Main Title -->
+    <h1 class="df-heading-xl">
+      <span class="df-gradient-text">Design System</span> Example
+    </h1>
+    <p class="df-text-muted">Explore the Demo Factory design components</p>
+    
+    <!-- Typography Section -->
+    <section style="margin-top: 60px; margin-bottom: 40px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Typography</h2>
+      <div class="df-card-simple" style="text-align: left; max-width: 800px; margin: 0 auto;">
+        <h3 class="df-heading-lg">Large Heading</h3>
+        <p>This is a paragraph with normal text. The Demo Factory design system provides consistent typography across all components.</p>
+        <p class="df-text-muted">This is muted text, perfect for subtitles and secondary information.</p>
+      </div>
+    </section>
+    
+    <!-- Buttons Section -->
+    <section style="margin-bottom: 40px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Buttons</h2>
+      <div class="df-flex df-flex-center" style="flex-wrap: wrap;">
+        <button class="df-btn df-btn-primary">Primary Button</button>
+        <button class="df-btn df-btn-secondary">Secondary Button</button>
+        <button class="df-btn df-btn-primary" disabled>Disabled Button</button>
+      </div>
+    </section>
+    
+    <!-- Cards Section -->
+    <section style="margin-bottom: 40px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Cards</h2>
+      <div class="df-grid df-grid-auto">
+        <div class="df-card">
+          <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Gradient Card</h3>
+          <img class="df-thumbnail" src="../Assets/observability.png" alt="Observability">
+          <p style="margin: 10px 0;">This card uses a subtle gradient background.</p>
+          <button class="df-btn df-btn-primary">Learn More</button>
+        </div>
+        
+        <div class="df-card">
+          <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Demo Card</h3>
+          <img class="df-thumbnail" src="../Assets/ai1.png" alt="AI Demo">
+          <p style="margin: 10px 0;">Interactive cards with hover effects.</p>
+          <button class="df-btn df-btn-primary">View Demo</button>
+        </div>
+        
+        <div class="df-card">
+          <h3 style="margin: 0 0 10px 0; font-size: 1.2rem;">Another Card</h3>
+          <img class="df-thumbnail" src="../Assets/platthumb2.png" alt="Platform">
+          <p style="margin: 10px 0;">Consistent spacing and styling.</p>
+          <button class="df-btn df-btn-primary">Explore</button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Simple Card Section -->
+    <section style="margin-bottom: 40px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Simple Card with Backdrop Blur</h2>
+      <div class="df-card-simple" style="max-width: 600px; margin: 0 auto; text-align: left;">
+        <h3 style="margin: 0 0 12px 0;">Information Card</h3>
+        <p>Simple cards with backdrop blur effect are perfect for overlaying content on complex backgrounds. They provide good readability while maintaining the design aesthetic.</p>
+        <div class="df-flex" style="margin-top: 16px; gap: 8px;">
+          <button class="df-btn df-btn-secondary">Cancel</button>
+          <button class="df-btn df-btn-primary">Confirm</button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Layout Examples -->
+    <section style="margin-bottom: 40px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Layout Components</h2>
+      
+      <h3 style="font-size: 1.1rem; margin: 20px 0 10px;">Flex Layout - Space Between</h3>
+      <div class="df-card-simple">
+        <div class="df-flex df-flex-between">
+          <span>Left Side</span>
+          <span>Right Side</span>
+        </div>
+      </div>
+      
+      <h3 style="font-size: 1.1rem; margin: 20px 0 10px;">Flex Layout - Centered</h3>
+      <div class="df-card-simple">
+        <div class="df-flex df-flex-center">
+          <span>Item 1</span>
+          <span>Item 2</span>
+          <span>Item 3</span>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Thumbnails Section -->
+    <section style="margin-bottom: 60px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Thumbnail Styles</h2>
+      <div class="df-flex df-flex-center" style="flex-wrap: wrap;">
+        <div style="text-align: center;">
+          <p class="df-text-muted" style="margin-bottom: 10px;">Small Thumbnail</p>
+          <img class="df-thumbnail-sm" src="../Assets/BIthumb2.png" alt="BI Demo">
+        </div>
+        <div style="text-align: center;">
+          <p class="df-text-muted" style="margin-bottom: 10px;">Small Thumbnail</p>
+          <img class="df-thumbnail-sm" src="../Assets/secthumb2.png" alt="Security Demo">
+        </div>
+        <div style="text-align: center;">
+          <p class="df-text-muted" style="margin-bottom: 10px;">Small Thumbnail</p>
+          <img class="df-thumbnail-sm" src="../Assets/O11ythumb2.png" alt="O11y Demo">
+        </div>
+      </div>
+    </section>
+    
+    <!-- Color Palette Display -->
+    <section style="margin-bottom: 60px;">
+      <h2 class="df-heading-lg" style="margin-bottom: 20px;">Color Palette</h2>
+      <div class="df-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); max-width: 800px; margin: 0 auto;">
+        <div class="df-card-simple" style="background: var(--df-color-orange); color: var(--df-text-dark);">
+          <strong>Orange</strong>
+          <p style="margin: 8px 0 0;">#ffb300</p>
+        </div>
+        <div class="df-card-simple" style="background: var(--df-color-pink); color: var(--df-text-dark);">
+          <strong>Pink</strong>
+          <p style="margin: 8px 0 0;">#f72ea7</p>
+        </div>
+        <div class="df-card-simple" style="background: var(--df-color-violet); color: var(--df-text-primary);">
+          <strong>Violet</strong>
+          <p style="margin: 8px 0 0;">#7e57c2</p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer style="margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--df-border-color);">
+      <p class="df-text-muted">Demo Factory Design System v1.0.0</p>
+      <p class="df-text-muted" style="font-size: 0.85rem; margin-top: 8px;">
+        Use this design system in your own portals by including the CSS files.
+      </p>
+    </footer>
+    
+  </div>
+</body>
+</html>
