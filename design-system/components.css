@@ -69,7 +69,7 @@ body.df-body {
   box-shadow: var(--df-shadow-md);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: var(--df-spacing-sm);
 }
 
 .df-card-simple {
@@ -102,8 +102,16 @@ body.df-body {
 }
 
 .df-btn-primary:hover {
-  filter: brightness(0.98);
+  filter: brightness(1.1);
   transform: translateY(-1px);
+}
+
+.df-btn-primary:disabled,
+.df-btn-primary[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
 }
 
 .df-btn-secondary {
@@ -114,6 +122,12 @@ body.df-body {
 
 .df-btn-secondary:hover {
   background: var(--df-bg-card-hover);
+}
+
+.df-btn-secondary:disabled,
+.df-btn-secondary[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 /* Logo Display */
